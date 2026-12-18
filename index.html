@@ -463,6 +463,20 @@ Details:
 ${message}`);
             window.location.href = `mailto:adhikarigaurav82@gmail.com?subject=${subject}&body=${body}`;
         });
+    // Mobile menu toggle + close when any link is clicked
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+    });
+    
+    mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden');
+    });
+    });
+
     </script>
 </body>
 </html>
